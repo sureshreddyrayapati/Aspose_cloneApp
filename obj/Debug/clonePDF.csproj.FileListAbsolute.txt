@@ -1,0 +1,11 @@
+C:\Users\dell\source\repos\clonePDF\bin\Debug\clonePDF.exe.config
+C:\Users\dell\source\repos\clonePDF\bin\Debug\clonePDF.exe
+C:\Users\dell\source\repos\clonePDF\bin\Debug\clonePDF.pdb
+C:\Users\dell\source\repos\clonePDF\obj\Debug\clonePDF.csproj.AssemblyReference.cache
+C:\Users\dell\source\repos\clonePDF\obj\Debug\WordPdfConverterApp.Form1.resources
+C:\Users\dell\source\repos\clonePDF\obj\Debug\clonePDF.Properties.Resources.resources
+C:\Users\dell\source\repos\clonePDF\obj\Debug\clonePDF.csproj.GenerateResource.cache
+C:\Users\dell\source\repos\clonePDF\obj\Debug\clonePDF.csproj.CoreCompileInputs.cache
+C:\Users\dell\source\repos\clonePDF\obj\Debug\clonePDF.exe
+C:\Users\dell\source\repos\clonePDF\obj\Debug\clonePDF.pdb
+C:\Users\dell\source\repos\clonePDF\obj\Debug\clonePDF.MainFom.resources
